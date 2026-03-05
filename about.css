@@ -1,0 +1,201 @@
+/* ================= GOOGLE FONT ================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+/* ================= RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background: #F8FAFC;
+    overflow-x: hidden;
+    color: #1E293B;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+
+/* ================= NAVBAR ================= */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2563EB;
+    color: white;
+    z-index: 1000;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Logo */
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo-text {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: white;
+}
+
+
+/* Nav Links */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    padding: 5px 0;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    border-bottom: 2px solid white;
+}
+
+
+/* ================= HERO ================= */
+
+.page-hero {
+    padding: 150px 20px 60px;
+    text-align: center;
+    background: linear-gradient(135deg, #2563EB, #1E3A8A);
+    color: white;
+}
+
+.page-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 3rem);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.page-hero p {
+    font-size: 1.2rem;
+    max-width: 650px;
+    margin: auto;
+    opacity: 0.9;
+}
+
+
+/* ================= ABOUT SECTION ================= */
+
+.about-content {
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    /* ترتيب الصناديق عمودي */
+    gap: 35px;
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* About Box */
+
+.about-box {
+    background: white;
+    padding: 35px 30px;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+    text-align: center;
+    /* يجعل العنوان والنص في المنتصف */
+}
+
+.about-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.1);
+}
+
+.about-box h2 {
+    color: #1E293B;
+    margin-bottom: 18px;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.about-box p {
+    color: #475569;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+
+/* List */
+
+.about-box ul {
+    margin-top: 12px;
+    padding-right: 0;
+    /* إزالة التباعد الأيمن */
+    list-style: none;
+    /* إزالة النقاط الافتراضية */
+}
+
+.about-box ul li {
+    margin-bottom: 10px;
+    color: #475569;
+    font-size: 0.97rem;
+}
+
+
+/* إضافة نقطة قبل كل عنصر */
+
+.about-box ul li::before {
+    content: "•";
+    color: #2563EB;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+    nav {
+        padding: 15px 20px;
+    }
+    nav ul {
+        gap: 15px;
+        font-size: 0.95rem;
+    }
+    .page-hero {
+        padding-top: 130px;
+    }
+    .about-content {
+        gap: 25px;
+    }
+    .page-hero h1 {
+        font-size: 2rem;
+    }
+    .page-hero p {
+        font-size: 1.05rem;
+    }
+}

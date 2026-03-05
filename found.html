@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إضافة موجود</title>
+    <link rel="stylesheet" href="found.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav>
+        <div class="logo-container">
+            <img src="photo_2026-03-05_16-04-58.jpg" alt="شعار الجامعة" class="logo-img">
+            <span class="logo-text">University Found & Lost</span>
+        </div>
+
+        <ul id="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="lost.html">المفقودات</a></li>
+            <li><a href="found.html" class="active">الموجودات</a></li>
+            <li><a href="about.html">حول الموقع</a></li>
+        </ul>
+    </nav>
+
+    <!-- ================= PAGE HERO ================= -->
+    <section class="page-hero">
+        <h1>إضافة شيء تم العثور عليه</h1>
+        <p>شارك العناصر التي عثرت عليها لتعود إلى أصحابها بسرعة ❤️</p>
+    </section>
+
+    <!-- ================= FORM ================= -->
+    <div class="form-container">
+
+
+
+        <label>نوع الشيء</label>
+        <input type="text" id="type">
+
+        <label>المكان الذي وجدته فيه</label>
+        <input type="text" id="place">
+
+        <label>المكان الذي وضعته فيه</label>
+        <input type="text" id="put_place" placeholder=" مثال: مكتب الحراسةاو مازال عندك ">
+
+        <label>رقم الهاتف للتواصل</label>
+        <input type="tel" id="phone" placeholder="مثال: 0550000000">
+
+        <label>الوصف</label>
+        <textarea id="description"></textarea>
+
+        <label>صورة (اختياري)</label>
+        <input type="file">
+
+        <button onclick="addFound()">نشر</button>
+    </div>
+
+    <script src="found.js"></script>
+</body>
+
+</html>
